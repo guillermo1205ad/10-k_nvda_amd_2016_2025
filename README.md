@@ -201,4 +201,5 @@ For 2016–2025 you should see **20** files (10 AMD + 10 NVIDIA).
 ---
 
 ## Data note
-This repository contains code only. Provide your own 10-K PDFs from official sources.
+This repository includes the pipeline and (optionally) a dataset of **Form 10-K PDFs for NVIDIA and AMD covering 2016–2025**.  
+You can reuse this workflow in other contexts by replacing the PDFs in `./pdfs/` with your own documents, then re-running the extraction, cleaning, and metric steps.
