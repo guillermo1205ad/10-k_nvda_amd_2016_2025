@@ -1,0 +1,516 @@
+ITEM 1. BUSINESS
+Our Company
+NVIDIA pioneered accelerated computing to help solve the most challenging computational problems. Since our
+original focus on PC graphics, we have expanded to several other large and important computationally intensive
+fields. Fueled by the sustained demand for exceptional 3D graphics and the scale of the gaming market, NVIDIA
+has leveraged its GPU architecture to create platforms for scientific computing, artificial intelligence, or AI, data
+science, autonomous vehicles, or AV, robotics, and augmented and virtual reality, or AR and VR.
+The GPU was initially used to simulate human imagination, enabling the virtual worlds of video games and films.
+Today, it also simulates human intelligence, enabling a deeper understanding of the physical world. Its parallel
+processing capabilities, supported by up to thousands of computing cores, are essential to running deep learning
+algorithms. This form of AI, in which software writes itself by learning from data, can serve as the brain of
+computers, robots and self-driving cars that can perceive and understand the world. GPU-powered deep learning
+is being adopted by thousands of enterprises to deliver services and products that would have been impossible
+with traditional coding.
+NVIDIA has a platform strategy, bringing together hardware, software, algorithms, libraries, systems, and services
+to create unique value for the markets we serve. While the requirements of these end markets are diverse, we
+address them with a unified underlying architecture leveraging our GPUs and software stacks. The programmable
+nature of our architecture allows us to support several multi-billion-dollar end markets with the same underlying
+technology by using a variety of software stacks developed either internally or by third party developers and
+partners. The large and growing number of developers across our platforms strengthens our ecosystem and
+increases the value of our platform to our customers.
+Innovation is at our core. We have invested over $24 billion in research and development since our inception,
+yielding inventions that are essential to modern computing. Our invention of the GPU in 1999 defined modern
+computer graphics and established NVIDIA as the leader in visual computing. With our introduction of the CUDA
+programming model in 2006, we opened the parallel processing capabilities of the GPU for general purpose
+computing. This approach significantly accelerates the most demanding high-performance computing, or HPC,
+applications in fields such as aerospace, bio-science research, mechanical and fluid simulations, and energy
+exploration. Today, our GPUs power many of the fastest supercomputers across the world. In addition, the
+massively parallel compute architecture of our GPUs and associated software are well suited for deep learning
+and machine learning, powering the era of AI. While traditional CPU-based approaches no longer deliver advances
+on the pace described by Moore's Law, we deliver GPU performance improvements on a pace ahead of Moore's
+Law, giving the industry a path forward.
+Gamers choose NVIDIA GPUs to enjoy immersive, increasingly cinematic virtual worlds. GPUs also help underpin
+the world's fastest growing spectator sport, eSports, which attracts hundreds of millions of viewers to watch topquality gaming. In addition to serving the growing number of gamers, the market for gaming GPUs is expanding as
+a result of the burgeoning population of live streamers, broadcasters, artists and creators.
+Researchers use our GPUs to accelerate a wide range of important applications, from simulating molecular
+dynamics to weather forecasting. With support for more than over 600 applications - including the top 15 HPC
+applications - NVIDIA GPUs enable some of the most promising areas of discovery, from weather prediction to
+materials science and from wind tunnel simulation to genomics. NVIDIA GPUs power the top supercomputers in
+the United States and Europe. Including GPUs and networking, NVIDIA powers nearly 70%, and 8 of the top 10,
+supercomputers on the global TOP500 list.
+The world's leading cloud service providers and consumer internet companies use our GPUs to enable, accelerate
+or enrich the services they deliver to billions of end-users, including search, social networking, online shopping,
+live video, translation, AI assistants, navigation, and cloud computing.
+A rapidly growing number of enterprises and startups across a broad range of industries use our GPUs and AI
+software to bring automation to the products and services they build. For example, the transportation industry is
+turning to our platforms for AV; the healthcare industry is leveraging them for enhanced medical imaging and
+accelerated drug discovery; and the financial services industry is using them for fraud detection.
+
+Professional designers use our GPUs to create visual effects in movies and design products ranging from soft
+drink bottles to commercial aircraft.
+
+Headquartered in Santa Clara, California, NVIDIA was incorporated in California in April 1993 and reincorporated
+in Delaware in April 1998.
+Pending Acquisition of Arm Limited
+On September 13, 2020, we entered into a Share Purchase Agreement, or the Purchase Agreement, with Arm
+Limited, or Arm, and SoftBank Group Capital Limited and SVF Holdco (UK) Limited, or together, SoftBank, for us
+to acquire, from SoftBank, all allotted and issued ordinary shares of Arm in a transaction valued at $40 billion. The
+announced acquisition is expected to bring together NVIDIA's leading AI computing platform with Arm's vast
+ecosystem to create the premier computing company for the age of artificial intelligence, accelerating innovation
+while expanding into large, high-growth markets. We paid $2 billion in cash at signing, or the Signing
+Consideration, and will pay upon closing of the acquisition $10 billion in cash and issue to SoftBank 44.3 million
+shares of our common stock with an aggregate value of $21.5 billion. The transaction includes a potential earn out,
+which is contingent on the achievement of certain financial performance targets by Arm during the fiscal year
+ending March 31, 2022. If the financial targets are achieved, SoftBank can elect to receive either up to an
+additional $5 billion in cash or up to an additional 10.3 million shares of our common stock. We will issue up to
+$1.5 billion in restricted stock units to Arm employees after closing. The $2 billion paid upon signing was allocated
+between advanced consideration for the acquisition of $1.36 billion and the prepayment of intellectual property
+licenses from Arm of $0.17 billion and royalties of $0.47 billion, both with a 20-year term. The closing of the
+acquisition is subject to customary closing conditions, including receipt of specified governmental and regulatory
+consents and approvals and expiration of any related mandatory waiting period, and Arm's implementation of the
+reorganization and distribution of Arm's IoT Services Group and certain other assets and liabilities. We are
+engaged with regulators in the United States, the United Kingdom, the European Union, China and other
+jurisdictions. If the Purchase Agreement is terminated under certain circumstances, we will be refunded
+$1.25 billion of the Signing Consideration. The $2 billion payment upon signing was allocated on a fair value basis
+and any refund of the Signing Consideration will use stated values in the Purchase Agreement. We believe the
+closing of the acquisition will likely occur in the first quarter of calendar year 2022.
+Our Businesses
+We report our business results in two segments.
+Our Graphics segment includes GeForce GPUs for gaming and PCs, the GeForce NOW game streaming service
+and related infrastructure, and solutions for gaming platforms; Quadro/NVIDIA RTX GPUs for enterprise
+workstation graphics; vGPU software for cloud-based visual and virtual computing; and automotive platforms for
+infotainment systems.
+Our Compute & Networking segment includes Data Center platforms and systems for AI, HPC, and accelerated
+computing; Mellanox networking and interconnect solutions; automotive AI Cockpit, autonomous driving
+development agreements, and autonomous vehicle solutions; and Jetson for robotics and other embedded
+platforms.
+Our Markets
+We specialize in markets in which our computing platforms can provide tremendous acceleration for applications.
+These platforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver
+value that is unique in the marketplace. Our platforms address four large markets where our expertise is critical:
+Gaming, Professional Visualization, Data Center, and Automotive.
+Gaming
+Computer gaming is the largest entertainment industry. Many factors propel computer gaming's growth, including
+new high production value games and franchises, the continued rise of competitive gaming or eSports, social
+connectivity and the demand for more content from game streamers, modders and creators.
+Our gaming platforms leverage our GPUs and sophisticated software to enhance the gaming experience with
+smoother, higher quality graphics. This includes GeForce Experience, our gaming application that optimizes the
+PC user's settings for each application and enables gamers to record and share gameplay.
+We developed NVIDIA RTX bringing next generation graphics and AI to games. The NVIDIA RTX line-up features
+ray tracing technology for real-time, cinematic-quality rendering. Ray tracing, which has long been used for special
+effects in the movie industry, is a computationally intensive technique that simulates the physical behavior of light
+to achieve greater realism in computer-generated scenes. NVIDIA RTX also features deep learning super
+sampling, or DLSS, our AI technology that boosts frame rates while generating beautiful, sharp images for games.
+
+Our products for the gaming market include GeForce RTX and GeForce GTX GPUs for PC gaming, SHIELD
+devices for gaming and streaming, GeForce NOW for cloud-based gaming, as well as platforms and development
+services for specialized console gaming devices.
+Professional Visualization
+We serve the Professional Visualization market by working closely with independent software vendors to optimize
+their offerings for NVIDIA GPUs. Our GPU computing solutions enhance productivity and introduce new
+capabilities for critical parts of the workflow for such major industries as automotive, media and entertainment,
+architectural engineering, oil and gas, and medical imaging.
+Designers who build the products we use every day need the images that they view digitally to mirror reality. This
+requires simulating the physical behavior of light and materials, or physically-based rendering. Our DesignWorks
+software delivers this to designers and enables an architect designing a building with a computer-aided design
+package to interact with the model in real time, view it in greater detail, and generate photorealistic renderings for
+the client. It also allows an automotive designer to create a highly realistic 3D image of a car, which can be viewed
+from all angles, reducing reliance on costly, time-consuming full-scale clay models.
+Our Professional Visualization platforms are critical enablers in many fields, such as design and manufacturing
+and digital content creation. Design and manufacturing encompass computer-aided design, architectural design,
+consumer-products manufacturing, medical instrumentation, and aerospace. Digital content creation includes
+professional video editing and post-production, special effects for films, and broadcast-television graphics.
+The NVIDIA RTX platform makes it possible to render film-quality, photorealistic objects and environments with
+physically accurate shadows, reflections and refractions using ray tracing in real-time. Many leading 3D design
+and content creation applications developed by our ecosystem partners now support RTX, allowing professionals
+to accelerate and transform their workflows with NVIDIA RTX GPUs.
+Just as VR is becoming more important in gaming, it is also being incorporated in a growing number of enterprise
+applications. Virtual car showrooms, surgical training, architectural walkthroughs, and bringing historical scenes to
+life all deploy this technology, powered by our GPUs.
+Data Center
+The NVIDIA computing platform is focused on accelerating the most compute-intensive workloads, such as AI,
+data analytics, graphics and scientific computing, across hyperscale, cloud, enterprise, public sector, and edge
+data centers. The platform consists of our energy efficient GPUs, interconnects and systems, our CUDA
+programming model, and a growing body of software libraries, Software Development Kits, or SDKs, application
+frameworks and services.
+In the field of AI, NVIDIA's platform accelerates both deep learning and machine learning workloads. Deep learning
+is a computer science approach where neural networks are trained to recognize patterns from massive amounts of
+data in the form of images, sounds and text - in some instances better than humans. Machine learning is a related
+approach that leverages algorithms as well as data to learn how to make determinations or predictions, often used
+in data science. HPC, also referred to as scientific computing, uses numerical computational approaches to solve
+large and complex problems. For both AI and HPC applications, the NVIDIA accelerated computing platform
+greatly increases the performance and power efficiency of high-performance computers and data centers.
+We are engaged with thousands of organizations working on AI in a multitude of industries, from automating tasks
+such as reading medical images, to enabling fraud detection in financial services, to optimizing oil exploration and
+drilling. These organizations include the world's leading consumer internet and cloud services companies, which
+are using AI for critical tasks such as natural language processing and recommendation systems; enterprises that
+are increasingly turning to AI to improve products and services; and startups seeking to implement AI in
+transformative ways across multiple industries. We partnered with industry leaders such as IBM, Microsoft, Oracle,
+SAP, and VMware to bring AI to enterprise users. We also have partnerships in transportation, retail, healthcare
+and manufacturing, among others, to accelerate the adoption of AI.
+At the foundation of the NVIDIA accelerated computing platform are our GPUs, which excel at parallel workloads
+such as the training and inferencing of neural networks. They are available in industry standard servers from every
+major computer maker worldwide, including Cisco, Dell, HP, Inspur, and Lenovo; from every major cloud service
+provider such as Alicloud, Amazon Web Services, Baidu Cloud, Google Cloud, IBM Cloud, Microsoft Azure, and
+Oracle Cloud; as well as in our DGX AI supercomputer, a purpose-built system for deep learning and GPU
+
+accelerated applications. To facilitate customer adoption, we have also built other ready-to-use systems and
+reference designs around our GPUs, including
+
+HGX for hyperscale and supercomputing data centers, EGX for enterprise and edge computing, and AGX for
+autonomous machines.
+In fiscal year 2021, we completed the acquisition of Mellanox Technologies, Ltd., or Mellanox, a supplier of highperformance interconnect and networking products that are now part of our Data Center market platform. Mellanox
+interconnects are included in our DGX, HGX and EGX platforms and continue to be available on a standalone
+basis. With Mellanox, we can optimize across the entire computing, networking, and storage stack to deliver data
+center-scale computing solutions. For example, we announced a new class of processor - the data processing
+unit, or DPU - supported by a novel data-center-infrastructure-on-a-chip architecture, or DOCA, that enables
+breakthrough networking, storage and security performance.
+While our approach starts with powerful chips, what makes it a computing platform is our large body of software,
+including the CUDA parallel programming model, the CUDA-X collection of application acceleration libraries,
+Application Programming Interfaces, or APIs, SDKs and tools, and domain-specific application frameworks. We
+also offer the NVIDIA GPU Cloud registry, or NGC, a comprehensive catalog of easy-to-use, optimized software
+stacks across a range of domains including scientific computing, deep learning, and machine learning. With NGC,
+AI developers, researchers and data scientists can get started with the development of AI and HPC applications
+and deploy them on DGX systems, NGC-ready workstations or servers from our systems partners, or with
+NVIDIA's cloud partners such as Amazon Web Services, Google Cloud, Microsoft Azure, or Oracle Cloud.
+We also serve the data center market with NVIDIA virtual GPU (vGPU) software products that enable powerful
+GPU performance for workloads ranging from graphics-rich virtual desktops and workstations to data science and
+AI. Installed on a physical GPU in a cloud or enterprise data center server, NVIDIA vGPU software creates virtual
+GPUs that can be shared across multiple virtual machines accessed on any device, anywhere. With companies
+supporting more offsite workers than ever before, NVIDIA vGPU software products are enabling remote access to
+professional graphics and accelerated computing for data scientists, researchers, designers, engineers, and
+creative professionals across industries such as healthcare, manufacturing, architecture, and media and
+entertainment.
+Automotive
+NVIDIA's Automotive market is comprised of cockpit infotainment solutions, AV platforms, and associated
+development agreements. Leveraging our technology leadership in AI and building on our long-standing
+automotive relationships, we are delivering a complete end-to-end solution for the AV market under the DRIVE
+brand. NVIDIA has demonstrated multiple applications of AI within the car: AI can drive the car itself as a pilot in
+fully autonomous mode or it can also be a co-pilot, assisting the human driver while creating a safer driving
+experience.
+NVIDIA is working with several hundred partners in the automotive ecosystem including automakers, truck makers,
+tier-one suppliers, sensor manufacturers, automotive research institutions, HD mapping companies, and startups
+to develop and deploy AI systems for self-driving vehicles. Our unified AI computing architecture starts with training
+deep neural networks using our GPUs, and then running a full perception, planning and control stack within the
+vehicle on the NVIDIA DRIVE computing platform. The in-vehicle platform consists of the high-performance,
+energy efficient DRIVE AGX computing hardware, and open, modular software, including DRIVE AV for
+autonomous driving and DRIVE IX for in-vehicle intelligent experience and AI assistants.
+NVIDIA DRIVE can perceive and understand in real-time what is happening around the vehicle, precisely locate
+itself on an HD map, and plan a safe path forward. This advanced self-driving car platform combines deep
+learning, sensor fusion, and surround vision to change the driving experience. Our DRIVE platform scales from a
+palm-sized, energy-efficient module for automated highway-driving capabilities to a configuration with multiple
+systems aimed at enabling driverless cars. Our Xavier system-on-a-chip, or SoC, which started shipping in 2018,
+enables vehicles to use deep neural networks to process data from multiple cameras and sensors. It powers the
+DRIVE AutoPilot, NVIDIA's Level 2+ automated driving solution, combining the DRIVE AV self-driving solution with
+the DRIVE IX cockpit software, including a visualization system for allowing the driver to see what the car sees
+and plans to do. In fiscal year 2020, we announced our next-generation SoC, Orin.
+In addition, we offer a scalable data center-based simulation solution, NVIDIA DRIVE Constellation running DRIVE
+Sim software, for testing and validating a self-driving platform before commercial deployment. NVIDIA's unique
+end-to-end, software-defined approach is designed for continuous innovation and continuous development,
+enabling cars to receive over-the-air updates to add new features and capabilities throughout the life of a vehicle.
+
+Advancing the NVIDIA accelerated computing platform. NVIDIA's accelerated computing platform can solve
+complex problems in significantly less time and with lower power consumption than alternative computational
+approaches. Indeed, it can help solve problems that were previously deemed unsolvable. We work to deliver
+continued performance leaps that outpace Moore's Law by leveraging innovation across the architecture, chip
+design, system, and software layers. With our acquisition of Mellanox in fiscal year 2021, we strengthened our
+end-to-end expertise in data center architectures, positioning us for a future when the data center is the new unit of
+computing. This full-stack innovation approach allows us to deliver order-of-magnitude performance advantages
+relative to legacy approaches in our target markets, which include Gaming, Professional Visualization, Data
+Center, and Automotive. While the requirements of these end markets are diverse, we address them with a unified
+underlying architecture leveraging our GPUs and CUDA as the fundamental building blocks. The programmable
+nature of our architecture allows us to make leveraged investments in R&D: we can support several multi-billiondollar end markets with the same underlying technology by using a variety of software stacks developed either
+internally or by third party developers and partners. We utilize this platform approach in each of our target markets.
+Extending our technology and platform leadership in AI. We provide a complete, end-to-end accelerated
+computing platform for deep learning and machine learning, addressing both training and inferencing. This
+includes GPUs, interconnects, systems, our CUDA programming language, algorithms, libraries, and other
+software. GPUs are uniquely suited to AI, and we will continue to add AI-specific features to our GPU architecture
+to further extend our leadership position. Our AI technology leadership is reinforced by our large and expanding
+ecosystem in a virtuous cycle. Our GPU platforms are available from virtually every major server maker and cloud
+service provider, as well as on our own AI supercomputer. There are over 2.2 million developers worldwide using
+CUDA and our other software tools to help deploy our technology in our target markets. We evangelize AI through
+partnerships with hundreds of universities and more than 7,000 startups through our Inception program.
+Additionally, our Deep Learning Institute provides instruction on the latest techniques on how to design, train, and
+deploy neural networks in applications using our accelerated computing platform.
+Extending our technology and platform leadership in visual computing. We believe that visual computing is
+fundamental to the continued expansion and evolution of computing. We apply our research and development
+resources to extending our leadership in visual computing, enabling us to enhance the user experience for
+consumer entertainment and professional visualization applications. Our technologies are instrumental in driving
+gaming forward, as developers leverage our libraries and algorithms to create near-cinematic and VR experiences.
+Our close collaboration with game developers allows us to deliver an optimized gaming experience on our
+GeForce platform. Our GeForce Experience gaming application further enhances each gamer's experience by
+optimizing their PC's settings, as well as enabling the recording and sharing of gameplay. We also enable
+interactive graphics applications - such as games, movie and photo editing and design software - to be accessed
+by almost any device, almost anywhere, through our cloud platforms such as GRID for enterprise and GeForce
+NOW for gaming.
+Advancing the leading autonomous vehicle platform. We believe the advent of AV will soon revolutionize the
+transportation industry. In our view, AI is the key technology enabler of this opportunity, as the algorithms required
+for autonomous driving - such as perception, localization, and planning - are too complex for legacy hand-coded
+approaches and will run on multiple trained neural networks instead. Therefore, we provide a full functionally safe
+AI-based hardware and software solution for the AV market under the DRIVE brand, which we are bringing to
+market through our partnerships with automotive original equipment manufacturers, or OEMs, tier-1 suppliers, and
+start-ups. Our AV solution also includes the GPU-based hardware required to train the neural networks before their
+in-vehicle deployment, as well as to re-simulate their operation prior to any over-the-air software updates. We
+believe our comprehensive, top-to-bottom and end-to-end approach will enable the transportation industry to solve
+the complex problems arising from the shift to autonomous driving.
+Leveraging our intellectual property. We believe our intellectual property is a valuable asset that can be
+accessed by our customers and partners through license and development agreements when they desire to build
+such capabilities directly into their own products, or have us do so through a custom development. Such license
+and development arrangements can further enhance the reach of our technology.
+Sales and Marketing
+Our worldwide sales and marketing strategy is key to achieving our objective of providing markets with our highperformance and efficient computing platforms. Our sales and marketing teams, located across our global
+
+markets, work closely with end customers and various industry ecosystems through our partner network. Our
+partner network
+
+incorporates each industry's respective OEMs, original device manufacturers, or ODMs, system builders, add-in
+board manufacturers, or AIBs, retailers/distributors, internet and cloud service providers, automotive
+manufacturers and tier-1 automotive suppliers, mapping companies, start-ups, and other ecosystem participants.
+Members of our sales team have technical expertise and product and industry knowledge. We also employ a team
+of application engineers to assist our partner network in designing, testing, and qualifying system designs that
+incorporate our platforms. We believe that the depth and quality of our design support are key to improving our
+partner network's time-to-market, maintaining a high level of customer satisfaction, and fostering relationships that
+encourage our end customers and partner network to use the next generation of our products within each platform.
+To encourage the development of applications optimized for our platforms, we seek to establish and maintain
+strong relationships in the software development community. Engineering and marketing personnel engage with
+key software developers to promote and discuss our platforms, as well as to ascertain individual product
+requirements and solve technical problems. Our developer program makes our products available to developers
+prior to launch in order to encourage the development of AI frameworks, SDKs, and APIs for software applications
+and game titles that are optimized for our platforms. Our Deep Learning Institute provides in-person and online
+training for developers in industries and organizations around the world to build AI and accelerated computing
+applications that leverage our platforms.
+As NVIDIA's business has evolved from a focus primarily on gaming products to broader markets, and from chips
+to platforms and complete systems, so, too, have our avenues to market. Thus, in addition to sales to customers in
+our partner network, certain of our platforms are also sold through e-tail channels, or direct to cloud service
+providers and enterprise customers.
+Seasonality
+Our computing platforms serve a diverse set of markets such as enterprise and cloud data centers, consumer
+gaming, professional workstations, and automotive. Our consumer products typically see stronger revenue in the
+second half of our fiscal year. In addition, based on the production schedules of key customers, some of our
+products for notebooks and game consoles typically generate stronger revenue in the second and third quarters,
+and weaker revenue in the fourth and first quarters. However, there can be no assurance that this trend will
+continue.
+Manufacturing
+We do not directly manufacture semiconductors used for our products. Instead, we utilize a fabless manufacturing
+strategy, whereby we employ world-class suppliers for all phases of the manufacturing process, including wafer
+fabrication, assembly, testing, and packaging. This strategy uses the expertise of industry-leading suppliers that
+are certified by the International Organization for Standardization in such areas as fabrication, assembly, quality
+control and assurance, reliability, and testing. Additionally, we can avoid many of the significant costs and risks
+associated with owning and operating manufacturing operations. While we may directly procure certain raw
+materials used in the production of our products, such as substrates and a variety of components, our suppliers
+are responsible for procurement of most of the raw materials used in the production of our products. As a result,
+we can focus our resources on product design, additional quality assurance, marketing, and customer support.
+We utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited and
+Samsung Electronics Co. Ltd, to produce our semiconductor wafers. We then utilize independent subcontractors,
+such as Amkor Technology, BYD Auto Co. Ltd., Hon Hai Precision Industry Co., King Yuan Electronics Co., Ltd.,
+Omni Logistics, LLC and Siliconware Precision Industries Company Ltd. to perform assembly, testing, and
+packaging of most of our products and platforms. We use contract manufacturers such as Flex Ltd. to manufacture
+our standard and custom adapter card products and switch systems, and Fabrinet to manufacture our cables. We
+purchase substrates from Ibiden Co. Ltd., Kinsus Interconnect Technology Corporation, and Unimicron Technology
+Corporation, and memory from Micron Technology, Samsung Semiconductor, Inc., and SK Hynix.
+We typically receive semiconductor products from our subcontractors, perform incoming quality assurance and
+configuration, and then ship the semiconductors to contract equipment manufacturers, or CEMs, distributors,
+motherboard and add-in card, or AIC, customers from our third-party warehouse in Hong Kong, Israel, and the
+United States. Generally, these manufacturers assemble and test the boards based on our design kit and test
+specifications, and then ship our products to retailers, system builders, or OEMs as motherboard and AIC
+solutions.
+We also utilize industry-leading contract manufacturers, or CMs, such as Flex Ltd. and Fabrinet, and ODMs such
+as Wistron Corporation, to manufacture some of our products for sale directly to end customers. In those cases,
+
+elements such as the GPU, SoC, memory, and integrated circuit are often consigned by us to the CMs, who are
+responsible for the procurement of other components used in the production process.
+Competition
+The market for our products is intensely competitive and is characterized by rapid technological change and
+evolving industry standards. We believe that the principal competitive factors in this market are performance,
+breadth of product offerings, access to customers and partners and distribution channels, software support,
+conformity to industry standard APIs, manufacturing capabilities, processor pricing, and total system costs. We
+believe that our ability to remain competitive will depend on how well we are able to anticipate the features and
+functions that customers and partners will demand and whether we are able to deliver consistent volumes of our
+products at acceptable levels of quality and at competitive prices. We expect competition to increase from both
+existing competitors and new market entrants with products that may be lower priced than ours, or may provide
+better performance or additional features not provided by our products. In addition, it is possible that new
+competitors or alliances among competitors could emerge and acquire significant market share.
+A significant source of competition comes from companies that provide or intend to provide GPUs, including Intel's
+recent announcement that they will introduce high performance GPUs, embedded SOCs, and other accelerated,
+AI computing processor products, and providers of semiconductor-based high-performance interconnect products
+based on InfiniBand, Ethernet, Fibre Channel and proprietary technologies. Some of our competitors may have
+greater marketing, financial, distribution and manufacturing resources than we do and may be more able to adapt
+to customer or technological changes. We expect an increasingly competitive environment in our fiscal year 2022.
+Our current competitors include:
+suppliers and licensors designing discrete and integrated GPUs and other accelerated computing
+solutions, including chipsets that incorporate 3D graphics, or HPC, such as Advanced Micro Devices, or
+AMD, Intel Corporation, and Xilinx, Inc.;
+large internet services companies with internal teams designing chips that incorporates HPC or
+accelerated computing functionality as part of their internal solutions or platforms, such as Alphabet Inc.
+and Amazon, Inc.;
+suppliers of SoC products that are embedded into automobiles, autonomous machines, and gaming
+devices, such as Ambarella, Inc., AMD, Broadcom Inc., Intel, Qualcomm Incorporated, Renesas
+Electronics Corporation, Samsung, and Xilinx or companies with internal teams designing SoC products
+for internal use, such as Tesla Motors; and
+suppliers of interconnect, switch and cable solutions such as Applied Optoelectronics, Inc., Arista
+Networks, Broadcom, Cisco Systems, Inc., Hewlett Packard Enterprise Company, Intel, Juniper Networks,
+Inc., Lumentum Holdings, Marvell Technology Group, and Xilinx, as well as internal teams of system
+vendors and large internet services companies such as Alphabet and Amazon.
+Patents and Proprietary Rights
+We rely primarily on a combination of patents, trademarks, trade secrets, employee and third-party nondisclosure
+agreements, and licensing arrangements to protect our intellectual property in the United States and
+internationally. Our currently issued patents have expiration dates from March 2021 to June 2045. We have
+numerous patents issued, allowed, and pending in the United States and in foreign jurisdictions. Our patents and
+pending patent applications primarily relate to our products and the technology used in connection with our
+products. We also rely on international treaties, organizations, and foreign laws to protect our intellectual property.
+The laws of certain foreign countries in which our products are or may be manufactured or sold, including various
+countries in Asia, may not protect our products or intellectual property rights to the same extent as the laws of the
+United States. This decreased protection makes the possibility of piracy of our technology and products more
+likely. We continuously assess whether and where to seek formal protection for particular innovations and
+technologies based on such factors as:
+the location in which our products are manufactured;
+our strategic technology or product directions in different countries;
+the degree to which intellectual property laws exist and are meaningfully enforced in different jurisdictions;
+and
+
+the commercial significance of our operations and our competitors' operations in particular countries and
+regions.
+
+We have also licensed technology from third parties and expect to continue to enter into such license agreements.
+Government Regulations
+Our worldwide business activities are subject to various laws, rules, and regulations of the United States as well as
+of foreign governments. Compliance with these laws, rules, and regulations has not had a material effect upon our
+capital expenditures, results of operations, or competitive position, and we do not currently anticipate material
+capital expenditures for environmental control facilities. Nevertheless, compliance with existing or future
+governmental regulations, including, but not limited to, those pertaining to global trade, business acquisitions,
+consumer and data protection, employee health and safety, and taxes, could have a material impact on our
+business in subsequent periods. Refer to "Item 1A. Risk Factors" for a discussion of these potential impacts.
+Human Capital Management
+We believe that our employees are our greatest assets, and they play a key role in creating long-term value for our
+stakeholders. As of January 31, 2021, we had 18,975 employees in 29 countries. 13,532 were engaged in
+research and development and 5,443 were engaged in sales, marketing, operations, and administrative positions.
+To be competitive and execute our business strategy successfully, we must recruit, develop, and retain talented
+employees, including qualified executives, scientists, engineers, technical staff, and research and development
+personnel. The primary ways in which we seek to do this are summarized below, in addition to an overview of
+employee programs we implemented in response to the COVID-19 pandemic.
+Recruitment
+The demand for talent in new markets, such as AI and deep learning, is increasingly competitive. Our intern and
+new college graduate recruiting programs are a sustainable source of talent. We partner with higher education
+institutions globally to develop our candidate pipelines, recruit at industry conferences, and encourage our
+employees to submit referrals, with over 36% of hires coming from internal recommendations. Collaborations with
+our community resource groups improve how we reach and attract minority candidates.
+Development and Retention
+To support employee advancement, we provide training on-the-job through coaching, feedback, and role modeling.
+We have a rich library of live and on-demand learning experiences such as workshops, panel discussions,
+speaker-based forums, and internally focused technical conferences. We curate learning libraries around our most
+common development needs, provide the latest technical platforms to support self-paced learning, and regularly
+listen to learner feedback through internal messaging channels to improve and update those topics. We offer
+tuition reimbursement programs and subsidize advanced technical education programs and online technical
+certifications. We encourage internal mobility through career expos and coaching, as well as foster mentorship
+connections and provide trained coaches as additional developmental support. Our strong partnerships with
+internal community resource groups allow us to personalize programs to address specific career development
+needs.
+To evaluate employee sentiment and engagement, we use several listening mechanisms such as pulse surveys, a
+suggestion box, and an anonymous third-party hotline.
+In fiscal year 2021, our overall turnover rate was 3.8%.
+Compensation, Benefits, and Well-Being
+Our compensation program rewards performance and is structured to encourage employees to invest in the
+company's future. Employees receive equity (except where unavailable due to local regulations) that is tied to the
+value of our stock price and vests over time to retain employees while simultaneously aligning their interests with
+those of our stockholders.
+We offer comprehensive benefits to support our employees' and their families' well-being, including 401(k)
+programs in the U.S., statutory pension programs outside the U.S., our employee stock purchase program, flexible
+work hours and time off, and programs to address mental health, stress, and time-management challenges. We
+evaluate our benefit offerings globally and are committed to providing tailored benefits based on community needs,
+including assistance for military members, additional mental health benefits, and support for new birth parents, and
+those who wish to become parents.
+Diversity and Inclusion
+
+We believe that diverse teams fuel innovation, and we are committed to creating an inclusive culture that supports
+all employees, regardless of gender, gender identity or expression, veteran status, race, ethnicity, or ability.
+We have increased our efforts to recruit, develop, and retain a more diverse workforce with a focus on those
+historically underrepresented in the technology field, including women, Black, and Hispanic candidates. In fiscal
+year 2021, we created the role of Head of Diversity, Inclusion, and Belonging, along with hiring a global diversity
+recruiting leader, and a Head of Strategic Initiatives to build our developer ecosystem and ensure it represents the
+global population.
+Efforts we are undertaking include:
+Shepherding underrepresented candidates through the interviewing process, engaging employees from
+underrepresented communities for recruiting events and interview panels, and increased investment in
+minority-serving institutions and professional organizations.
+Developing an internal slate of diverse talent for all open management positions, beginning semi-annual
+talent review sessions with executives to identify internal, diverse talent, and forming sponsorship and
+career acceleration programs.
+Increasing inclusion communications and pulse surveys to measure employee sentiment.
+As of January 31, 2021, our global workforce was 80% male and 20% female, and 6% of our workforce in the
+United States was composed of Black or African American, and Hispanic or Latino employees.
+Safety and COVID-19
+We support our people and their families in making their health a top priority. We implemented global protocols to
+slow the spread of COVID-19 and to keep our workforce safe by closing our offices around the world in March
+2020 for all except essential workers. We also eliminated most business travel. We provided our employees with
+resources to work remotely and continued to pay all employees and contractors. For essential labs and offices that
+remain open, we instituted appropriate safety protocols and social distancing guidelines. Additionally, we provided
+resources for employees, including work from home support, enhanced health coverage, reimbursement for
+certain work from home expenses, and learning and development resources on how to lead and manage remotely.
+Information About Our Executive Officers
+The following sets forth certain information regarding our executive officers, their ages and positions as of
+February 19, 2021:
+Name
+Age
+Position
+Jen-Hsun Huang
+58
+President and Chief Executive Officer
+Colette M. Kress
+53
+Executive Vice President and Chief Financial Officer
+Ajay K. Puri
+66
+Executive Vice President, Worldwide Field Operations
+Debora Shoquist
+66
+Executive Vice President, Operations
+Timothy S. Teter
+54
+Executive Vice President and General Counsel
+Jen-Hsun Huang co-founded NVIDIA in 1993 and has served as our President, Chief Executive Officer and a
+member of the Board of Directors since our inception. From 1985 to 1993, Mr. Huang was employed at LSI Logic
+Corporation, a computer chip manufacturer, where he held a variety of positions including as Director of Coreware,
+the business unit responsible for LSI's SOC. From 1983 to 1985, Mr. Huang was a microprocessor designer for
+Advanced Micro Devices, Inc., a semiconductor company. Mr. Huang holds a B.S.E.E. degree from Oregon State
+University and an M.S.E.E. degree from Stanford University.
+Colette M. Kress joined NVIDIA in 2013 as Executive Vice President and Chief Financial Officer. Prior to NVIDIA,
+Ms. Kress most recently served as Senior Vice President and Chief Financial Officer of the Business Technology
+and Operations Finance organization at Cisco Systems, Inc., a networking equipment company, since 2010. At
+Cisco, Ms. Kress was responsible for financial strategy, planning, reporting and business development for all
+business segments, engineering and operations. From 1997 to 2010 Ms. Kress held a variety of positions at
+Microsoft Corporation, a software company, including, beginning in 2006, Chief Financial Officer of the Server and
+Tools division, where Ms. Kress was responsible for financial strategy, planning, reporting and business
+development for the division. Prior to joining Microsoft, Ms. Kress spent eight years at Texas Instruments
+Incorporated, a semiconductor company, where she held a variety of finance positions. Ms. Kress holds a B.S.
+degree in Finance from University of Arizona and an M.B.A. degree from Southern Methodist University.
+
+Ajay K. Puri joined NVIDIA in 2005 as Senior Vice President, Worldwide Sales and became Executive Vice
+President, Worldwide Field Operations in 2009. Prior to NVIDIA, he held positions in sales, marketing, and general
+management over a 22-year career at Sun Microsystems, Inc., a computing systems company. Mr. Puri previously
+held marketing, management consulting, and product development positions at Hewlett-Packard Company, an
+information technology company, Booz Allen Hamilton Inc., a management and technology consulting company,
+and Texas Instruments Incorporated. Mr. Puri holds a B.S.E.E. degree from the University of Minnesota, an
+M.S.E.E. degree from the California Institute of Technology and an M.B.A. degree from Harvard Business School.
+Debora Shoquist joined NVIDIA in 2007 as Senior Vice President of Operations and in 2009 became Executive
+Vice President of Operations. Prior to NVIDIA, Ms. Shoquist served from 2004 to 2007 as Executive Vice
+President of Operations at JDS Uniphase Corp., a provider of communications test and measurement solutions
+and optical products for the telecommunications industry. She served from 2002 to 2004 as Senior Vice President
+and General Manager of the Electro-Optics business at Coherent, Inc., a manufacturer of commercial and
+scientific laser equipment. Previously, she worked at Quantum Corp., a data protection company, as President of
+the Personal Computer Hard Disk Drive Division, and at Hewlett-Packard Corp. Ms. Shoquist holds a B.S. degree
+in Electrical Engineering from Kansas State University and a B.S. degree in Biology from Santa Clara University.
+Timothy S. Teter joined NVIDIA in 2017 as Senior Vice President, General Counsel and Secretary and became
+Executive Vice President, General Counsel and Secretary in February 2018. Prior to NVIDIA, Mr. Teter spent more
+than two decades at the law firm of Cooley LLP. He was most recently a partner at Cooley, where he focused on
+litigating patent and technology related matters. Prior to attending law school, he worked as an engineer at
+Lockheed Missiles and Space Company. Mr. Teter holds a B.S. degree in Mechanical Engineering from the
+University of California at Davis and a J.D. degree from Stanford Law School.
+Available Information
+Our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K and, if applicable,
+amendments to those reports filed or furnished pursuant to Section 13(a) of the Securities Exchange Act of 1934,
+as amended, are available free of charge on or through our website, http://www.nvidia.com, as soon as reasonably
+practicable after we electronically file such material with, or furnish it to, the Securities and Exchange Commission,
+or the SEC. The SEC's website, http://www.sec.gov, contains reports, proxy and information statements, and other
+information regarding issuers that file electronically with the SEC. Our web site and the information on it or
+connected to it are not a part of this Annual Report on Form 10-K.
